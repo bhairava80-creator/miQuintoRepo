@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: miQuintoRepo
+Version: 0.1.0
+Summary: Un paquete pip simple de saludo
+Home-page: https://github.com/bhairava80-creator/miQuintoRepo
+Author: bhairava80-creator
+Author-email: bhairava80@gmail.com
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: summary
